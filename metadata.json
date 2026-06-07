@@ -1,0 +1,6 @@
+{
+  "name": "المساعد الأكاديمي الذكي",
+  "description": "منصة ذكية متخصصة في إعداد التراخيص، الملخصات، والاختبارات الجامعية من خلال تحليل الكتب والمذكرات الدراسية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
